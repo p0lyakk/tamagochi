@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8235ea8ea36764b4db8c00ec0f101401
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - hungerSlider: {instanceID: 0}
+  - happySprite: {fileID: -4822113036565320347, guid: d62238c80d018c64eb08f3cc0ab8049b, type: 3}
+  - sadSprite: {fileID: -7217827001583535863, guid: 675de08e635f0f44bbdbffa3f5e878f7, type: 3}
+  - mouthOpenSprite: {fileID: -1283236615229264451, guid: 871447ded6812cd4e8186bf23c591475, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
